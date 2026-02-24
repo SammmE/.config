@@ -1,0 +1,22 @@
+# Wallust-generated lazygit theme
+gui:
+  theme:
+    activeBorderColor:
+      - "50A4E9"
+      - bold
+    inactiveBorderColor:
+      - "576176"
+    optionsTextColor:
+      - "00B298"
+    selectedLineBgColor:
+      - "576176"
+    selectedRangeBgColor:
+      - "576176"
+    cherryPickedCommitBgColor:
+      - "50A4E9"
+    cherryPickedCommitFgColor:
+      - "9B9FA9"
+    unstagedChangesColor:
+      - "F8747E"
+    defaultFgColor:
+      - "9B9FA9"

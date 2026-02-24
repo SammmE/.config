@@ -1,0 +1,25 @@
+# Target: ~/.config/sway/colors
+set $background #1A1D23
+set $foreground #9B9FA9
+set $color0 #111317
+set $color1 #F8747E
+set $color2 #75AD47
+set $color3 #D09214
+set $color4 #50A4E9
+set $color5 #CC83E3
+set $color6 #00B298
+set $color7 #ADB0BB
+set $color8 #576176
+set $color9 #FAA5AB
+set $color10 #A5CD84
+set $color11 #EFBD58
+set $color12 #8DC3F1
+set $color13 #DEAEED
+set $color14 #27FFDF
+set $color15 #CACCD3
+
+# Apply to windows
+client.focused          $color4 $color4 $background $color4 $color4
+client.focused_inactive $color0 $color0 $foreground $color0 $color0
+client.unfocused        $color0 $color0 $color8     $color0 $color0
+client.urgent           $color1 $color1 $foreground $color1 $color1

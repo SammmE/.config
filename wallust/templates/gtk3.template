@@ -1,0 +1,293 @@
+/* Wallust-generated comprehensive GTK theme */
+
+/* === COLOR DEFINITIONS === */
+@define-color theme_bg_color {{background}};
+@define-color theme_fg_color {{foreground}};
+@define-color theme_base_color {{background}};
+@define-color theme_text_color {{foreground}};
+@define-color theme_selected_bg_color {{color4}};
+@define-color theme_selected_fg_color {{background}};
+@define-color insensitive_bg_color {{color8}};
+@define-color insensitive_fg_color {{color7}};
+@define-color insensitive_base_color {{background}};
+@define-color borders {{color8}};
+@define-color warning_color {{color3}};
+@define-color error_color {{color1}};
+@define-color success_color {{color2}};
+
+/* === GLOBAL STYLES === */
+* {
+    outline-color: @theme_selected_bg_color;
+    outline-width: 2px;
+    outline-offset: -2px;
+}
+
+window {
+    background-color: @theme_bg_color;
+    color: @theme_fg_color;
+}
+
+/* === BUTTONS === */
+button {
+    background: {{color8}};
+    color: @theme_fg_color;
+    border: 1px solid {{color8}};
+    border-radius: 4px;
+    padding: 6px 12px;
+    transition: all 200ms ease;
+}
+
+button:hover {
+    background: {{color4}};
+    border-color: {{color4}};
+}
+
+button:active {
+    background: {{color12}};
+}
+
+button:disabled {
+    background: @insensitive_bg_color;
+    color: @insensitive_fg_color;
+    opacity: 0.5;
+}
+
+button.destructive-action {
+    background: @error_color;
+    border-color: @error_color;
+}
+
+button.suggested-action {
+    background: @theme_selected_bg_color;
+    border-color: @theme_selected_bg_color;
+}
+
+/* === INPUT FIELDS === */
+entry {
+    background-color: @theme_base_color;
+    color: @theme_text_color;
+    border: 1px solid @borders;
+    border-radius: 4px;
+    padding: 6px;
+    transition: border-color 200ms ease;
+}
+
+entry:focus {
+    border-color: @theme_selected_bg_color;
+    box-shadow: 0 0 0 1px @theme_selected_bg_color;
+}
+
+entry:disabled {
+    background-color: @insensitive_base_color;
+    color: @insensitive_fg_color;
+}
+
+/* === SELECTIONS === */
+selection {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+*:selected {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+/* === SCROLLBARS === */
+scrollbar {
+    background-color: transparent;
+}
+
+scrollbar trough {
+    background-color: @theme_bg_color;
+}
+
+scrollbar slider {
+    background-color: {{color8}};
+    border-radius: 10px;
+    min-width: 10px;
+    min-height: 10px;
+    transition: background-color 200ms ease;
+}
+
+scrollbar slider:hover {
+    background-color: {{color4}};
+}
+
+scrollbar slider:active {
+    background-color: {{color12}};
+}
+
+/* === MENUS === */
+menu,
+.menu {
+    background-color: @theme_bg_color;
+    color: @theme_fg_color;
+    border: 1px solid @borders;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+menuitem {
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+menuitem:hover {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+menuitem:disabled {
+    color: @insensitive_fg_color;
+}
+
+/* === HEADERS === */
+headerbar {
+    background: {{background}};
+    color: @theme_fg_color;
+    border-bottom: 1px solid @borders;
+    padding: 6px;
+    min-height: 40px;
+}
+
+headerbar button {
+    background: transparent;
+    border: none;
+}
+
+headerbar button:hover {
+    background: {{color8}};
+}
+
+headerbar button:active {
+    background: {{color4}};
+}
+
+/* === NOTEBOOKS/TABS === */
+notebook {
+    background-color: @theme_bg_color;
+}
+
+notebook header {
+    background-color: {{background}};
+    border-bottom: 1px solid @borders;
+}
+
+notebook tab {
+    background: transparent;
+    color: {{color8}};
+    padding: 8px 16px;
+    border: none;
+    transition: all 200ms ease;
+}
+
+notebook tab:checked {
+    color: @theme_fg_color;
+    border-bottom: 2px solid @theme_selected_bg_color;
+}
+
+notebook tab:hover {
+    background: {{color8}};
+}
+
+/* === TOOLTIPS === */
+tooltip {
+    background-color: {{background}};
+    color: @theme_fg_color;
+    border: 1px solid {{color4}};
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+tooltip.background {
+    background-color: {{background}};
+}
+
+/* === PROGRESS BARS === */
+progressbar {
+    background-color: @theme_base_color;
+}
+
+progressbar progress {
+    background-color: @theme_selected_bg_color;
+    border-radius: 4px;
+}
+
+progressbar trough {
+    background-color: {{color8}};
+    border-radius: 4px;
+}
+
+/* === CHECKBOXES AND RADIO BUTTONS === */
+checkbutton check,
+radiobutton radio {
+    border: 1px solid @borders;
+    background-color: @theme_base_color;
+    min-width: 16px;
+    min-height: 16px;
+}
+
+checkbutton check:checked,
+radiobutton radio:checked {
+    background-color: @theme_selected_bg_color;
+    border-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+checkbutton check:disabled,
+radiobutton radio:disabled {
+    opacity: 0.5;
+}
+
+/* === LINKS === */
+link {
+    color: {{color4}};
+}
+
+link:visited {
+    color: {{color5}};
+}
+
+link:hover {
+    color: {{color12}};
+}
+
+/* === LISTS === */
+list {
+    background-color: @theme_base_color;
+    color: @theme_text_color;
+}
+
+list row {
+    padding: 8px;
+}
+
+list row:hover {
+    background-color: {{color8}};
+}
+
+list row:selected {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+/* === SEPARATORS === */
+separator {
+    background-color: @borders;
+    min-width: 1px;
+    min-height: 1px;
+}
+
+/* === POPOVERS === */
+popover {
+    background-color: @theme_bg_color;
+    border: 1px solid @borders;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+/* === SPINNERS === */
+spinner {
+    color: @theme_selected_bg_color;
+}

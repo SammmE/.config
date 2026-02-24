@@ -1,0 +1,22 @@
+# Wallust-generated lazygit theme
+gui:
+  theme:
+    activeBorderColor:
+      - "{{color4 | strip}}"
+      - bold
+    inactiveBorderColor:
+      - "{{color8 | strip}}"
+    optionsTextColor:
+      - "{{color6 | strip}}"
+    selectedLineBgColor:
+      - "{{color8 | strip}}"
+    selectedRangeBgColor:
+      - "{{color8 | strip}}"
+    cherryPickedCommitBgColor:
+      - "{{color4 | strip}}"
+    cherryPickedCommitFgColor:
+      - "{{foreground | strip}}"
+    unstagedChangesColor:
+      - "{{color1 | strip}}"
+    defaultFgColor:
+      - "{{foreground | strip}}"

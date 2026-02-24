@@ -1,0 +1,50 @@
+# -----------------------------------------------------------------
+# 1. DENY-ALL STRATEGY
+# -----------------------------------------------------------------
+# Ignore every single file and folder in this directory by default.
+/*
+
+# -----------------------------------------------------------------
+# 2. ALLOWLIST (Exceptions)
+# -----------------------------------------------------------------
+# Explicitly un-ignore the tools we want to track.
+
+# Keep this file itself
+!/.gitignore
+
+# --- System & Shell ---
+!/btop/
+!/eza/
+!/fish/
+!/fuzzel/
+!/ghostty/
+
+# --- Git & Version Control ---
+!/lazygit/
+
+# --- Editors & Dev Tools ---
+!/nvim/
+
+# --- UI / GTK ---
+!/glib-2.0/
+!/gtk-3.0/
+!/sway/
+!/Thunar/
+!/yambar/
+!/wallust/
+!/dunst/
+
+# -----------------------------------------------------------------
+# 3. SPECIFIC EXCLUSIONS (Re-ignore)
+# -----------------------------------------------------------------
+# These files are inside allowed folders, but we MUST NOT track them.
+
+# [NOISE] Machine state, window positions, and telemetry
+/fish/**/fish_variables
+/glib-2.0/settings/keyfile
+/nextjs-nodejs/config.json
+/nvim/lazy-lock.json
+
+# [BLOAT] Binary files and dependencies
+/blender/**/userpref.blend
+/opencode/node_modules/

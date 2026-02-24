@@ -1,0 +1,31 @@
+[main]
+font=JetBrainsMono Nerd Font:weight=bold:size=12
+width=45
+lines=12
+line-height=20
+horizontal-pad=30
+vertical-pad=20
+inner-pad=10
+icon-theme=Papirus-Dark
+icons-enabled=yes
+layer=overlay
+exit-on-keyboard-focus-loss=yes
+terminal=ghostty -e
+prompt="❯  "
+
+[colors]
+background={{background | strip}}ff
+text={{foreground | strip}}ff
+match={{color6 | strip}}ff
+selection={{color4 | strip}}55
+selection-match={{color6 | strip}}ff
+selection-text={{foreground | strip}}ff
+border={{color4 | strip}}ff
+
+[border]
+width=2
+radius=10
+
+[dmenu]
+mode=text
+exit-immediately-if-empty=yes
